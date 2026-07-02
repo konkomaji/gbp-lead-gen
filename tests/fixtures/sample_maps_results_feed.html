@@ -1,0 +1,61 @@
+<!--
+  SYNTHETIC FIXTURE - hand-crafted, not captured from a live Google Maps
+  page. This approximates the DOM structure of the logged-out Google Maps
+  search results feed (role="feed" container, role="article"-ish result
+  cards, jsaction-decorated spans) as of 2024-2025, for the purpose of
+  regression-testing scraper/listing_parser.py and scraper/selectors.py
+  without requiring live network/browser access. Real Google markup uses
+  obfuscated class names (qBF1Pd, W4Efsd, hfpxzc, etc.) which are
+  reproduced here to the extent needed for the multi-selector fallback
+  tests to exercise both the primary and fallback selector paths.
+-->
+<div role="feed" aria-label="Results for restaurant Kolkata">
+  <div jsaction="mouseover:pane">
+    <a class="hfpxzc" href="https://www.google.com/maps/place/Bhojohori+Manna/@22.5726,88.3639,17z/data=!3m1!4b1!4m6!3m5!1s0x3a0277e9a1234567:0x9876543210abcdef!8m2!3d22.5726!4d88.3639!16s%2Fg%2F11abcdefg" aria-label="Bhojohori Manna">
+      <div class="qBF1Pd fontHeadlineSmall">Bhojohori Manna</div>
+      <div class="W4Efsd">
+        <span><span>Bengali restaurant</span></span>
+      </div>
+      <div class="W4Efsd">
+        <span>4.3</span>
+        <span class="MW4etd">4.3</span>
+        <span class="UY7F9">(2,847)</span>
+      </div>
+      <div class="W4Efsd">
+        <span>Dine-in</span>
+        <span class="W4Efsd">88, Rashbehari Avenue, Gariahat, Kolkata, West Bengal 700029</span>
+      </div>
+      <div class="W4Efsd">
+        <span jsan="7.phone">+91 98300 12345</span>
+      </div>
+    </a>
+  </div>
+  <div jsaction="mouseover:pane">
+    <a class="hfpxzc" href="https://www.google.com/maps/place/Corner+Cafe/@22.55,88.36,17z/data=!4m6!3m5!1s0x0000000000000000:0x0000000000000001!8m2!3d22.55!4d88.36" aria-label="Corner Cafe">
+      <div class="qBF1Pd fontHeadlineSmall">Corner Cafe</div>
+      <div class="W4Efsd">
+        <span><span>Cafe</span></span>
+      </div>
+      <div class="W4Efsd">
+        <span>Claim this business</span>
+      </div>
+      <div class="W4Efsd">
+        <span>Dine-in</span>
+        <span class="W4Efsd">12 Park Street, Kolkata, West Bengal 700016</span>
+      </div>
+    </a>
+  </div>
+  <div jsaction="mouseover:pane">
+    <a class="hfpxzc" href="https://www.google.com/maps/place/No+Name+Eatery/@22.5,88.35,17z" aria-label="No Name Eatery">
+      <div class="qBF1Pd fontHeadlineSmall">No Name Eatery</div>
+      <div class="W4Efsd">
+        <span><span>Restaurant</span></span>
+      </div>
+      <div class="W4Efsd">
+        <span>3.9</span>
+        <span class="MW4etd">3.9</span>
+        <span class="UY7F9">(12)</span>
+      </div>
+    </a>
+  </div>
+</div>
